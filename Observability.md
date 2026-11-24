@@ -1,4 +1,4 @@
-> Generated from `docs/wiki/Observability.md` at v1.0.1. Edit it there: changes made here are overwritten on the next release.
+> Generated from `docs/wiki/Observability.md` at v1.0.2. Edit it there: changes made here are overwritten on the next release.
 
 # Observability
 

@@ -1,4 +1,4 @@
-> Generated from `src/config/schema/` at v1.0.1. Edit it there: changes made here are overwritten on the next release.
+> Generated from `src/config/schema/` at v1.0.2. Edit it there: changes made here are overwritten on the next release.
 
 Every field of `factory.yml` and `template.yml`. A field you leave out takes its default. Unknown fields are errors. The merge rule and layers are on [Customizing](Customizing).
 

@@ -1,4 +1,4 @@
-> Generated from `templates/review-only/README.md` at v1.0.1. Edit it there: changes made here are overwritten on the next release.
+> Generated from `templates/review-only/README.md` at v1.0.2. Edit it there: changes made here are overwritten on the next release.
 
 # review-only
 
