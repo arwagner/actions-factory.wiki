@@ -1,4 +1,4 @@
-> Generated from `docs/wiki/Safety.md` at v1.0.2. Edit it there: changes made here are overwritten on the next release.
+> Generated from `docs/wiki/Safety.md` at v1.0.3. Edit it there: changes made here are overwritten on the next release.
 
 # Safety
 
@@ -39,6 +39,10 @@ Assume issue and PR text can try to steer the agent, so:
 - The agent needs network access to install packages, so a successful prompt injection could leak **the agent's own credential**. Use an API key with a spend limit, never a key shared with anything important.
 - Transcripts aren't kept as artifacts on public repos.
 - Anyone can open an issue, but only people with write access can start a task on it.
+
+## ChatGPT logins for Codex
+
+In the ChatGPT-login mode, items whose author lacks write access are refused. A leaked ChatGPT login reaches your whole account, unlike a spend-capped API key, and the agent can read the login it leases. The saving token, `CODEX_POOL_TOKEN`, is yours, is never in the agent job, and is limited to environment secrets. See [Agents](Agents).
 
 ## What leaks, and what doesn't
 

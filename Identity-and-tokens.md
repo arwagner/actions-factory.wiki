@@ -1,4 +1,4 @@
-> Generated from `docs/wiki/Identity-and-tokens.md` at v1.0.2. Edit it there: changes made here are overwritten on the next release.
+> Generated from `docs/wiki/Identity-and-tokens.md` at v1.0.3. Edit it there: changes made here are overwritten on the next release.
 
 # Identity and tokens
 
@@ -42,4 +42,4 @@ An organization can require an owner's approval for fine-grained tokens that tar
 
 ## Other secrets
 
-The stub passes a fixed list of secrets by name (`secrets: inherit` passes nothing across owners): `FACTORY_TOKEN`, `FACTORY_CHECK_ENV`, `ANTHROPIC_API_KEY`, `CLAUDE_CODE_OAUTH_TOKEN`, `OPENAI_API_KEY`, `CODEX_ACCESS_TOKEN` and `COPILOT_GITHUB_TOKEN`. Each one reaches only the step that needs it. See [Agents](Agents) and [Safety](Safety).
+The stub passes a fixed list of secrets by name (`secrets: inherit` passes nothing across owners): `FACTORY_TOKEN`, `FACTORY_CHECK_ENV`, `ANTHROPIC_API_KEY`, `CLAUDE_CODE_OAUTH_TOKEN`, `OPENAI_API_KEY`, `CODEX_ACCESS_TOKEN`, `CODEX_POOL_TOKEN` and `COPILOT_GITHUB_TOKEN`. Each one reaches only the step that needs it. `CODEX_POOL_TOKEN` is only for the Codex ChatGPT-login mode: your own token, limited to environment secrets, held by the job that saves refreshed logins and never by the agent job. See [Agents](Agents) and [Safety](Safety).
