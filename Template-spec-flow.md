@@ -1,4 +1,4 @@
-> Generated from `templates/spec-flow/README.md` at v1.0.3. Edit it there: changes made here are overwritten on the next release.
+> Generated from `templates/spec-flow/README.md` at v1.1.0. Edit it there: changes made here are overwritten on the next release.
 
 # spec-flow
 

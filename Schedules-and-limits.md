@@ -1,4 +1,4 @@
-> Generated from `docs/wiki/Schedules-and-limits.md` at v1.0.3. Edit it there: changes made here are overwritten on the next release.
+> Generated from `docs/wiki/Schedules-and-limits.md` at v1.1.0. Edit it there: changes made here are overwritten on the next release.
 
 # Schedules and limits
 
